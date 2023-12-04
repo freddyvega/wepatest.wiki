@@ -1,4 +1,4 @@
-## Failure Processor Sybsystem 
+## Failure Processor Subsystem 
 ### (FailureProcessor.pm, failure_processor.pl)
 Failure Processor's responsibility is to mine test run results store and add rows to and/or increment `test_failure_tbl` count with/by each error encountered.
 The `automation_db.test_failure_tbl` can be mined to get meaningful and interesting information about the executed test runs; what that information looks like can be determined by the table schema of the test_failure_tbl as well as the query used to get the information. At a minimum, the information should include timestamp, step #, reason code, action to take and count.
